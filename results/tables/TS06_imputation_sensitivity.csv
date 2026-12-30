@@ -1,0 +1,11 @@
+Imputation Strategy,Model,N Rows,N Features,T1 R2,T1 RMSE,T1 MAE,T2 R2,T2 RMSE,T2 MAE
+Median Imputation (Full Features),XGBoost,5167,20,0.9051,12.2,7.24,0.8666,6532.28,3075.75
+Median Imputation (Full Features),Extra Trees,5167,20,0.9567,8.24,4.7,0.9068,5461.1,1940.93
+"KNN Imputation (k=5, Full Features)",XGBoost,5167,20,0.8808,13.67,8.4,0.8394,7167.39,3302.32
+"KNN Imputation (k=5, Full Features)",Extra Trees,5167,20,0.9266,10.72,5.96,0.87,6449.7,2304.75
+Iterative BayesRidge (Full Features),XGBoost,5167,20,0.8903,13.11,7.88,0.8568,6768.31,3097.99
+Iterative BayesRidge (Full Features),Extra Trees,5167,20,0.9365,9.98,5.26,0.9175,5138.13,2059.85
+Complete-Case (>80% Coverage Core),XGBoost,3075,11,0.8584,16.53,8.08,0.8084,7893.84,3449.18
+Complete-Case (>80% Coverage Core),Extra Trees,3075,11,0.9193,12.48,5.56,0.8933,5890.37,2403.19
+FSI/FAS Era Only (2005-2025),XGBoost,3575,20,0.9,13.56,7.8,0.8788,6899.69,3319.71
+FSI/FAS Era Only (2005-2025),Extra Trees,3575,20,0.9434,10.2,5.21,0.9095,5964.55,2428.87

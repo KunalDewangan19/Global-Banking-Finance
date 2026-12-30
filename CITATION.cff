@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this codebase or analytical results, please cite the accompanying study."
+title: "Leakage-Audited Explainable Multi-Output Machine Learning, Conformal Uncertainty Quantification, and Dynamic Stress-Testing of Global Banking Credit Depth and Macroeconomic Prosperity (1995-2025)"
+type: software
+authors:
+  - family-names: "[Author Surname]"
+    given-names: "[Author Given Name]"
+    affiliation: "[Institution Name]"
+version: "2.0.0"
+date-released: "2026-12-29"
+license: MIT
+keywords:
+  - banking credit depth
+  - macroeconomic prosperity
+  - explainable machine learning
+  - SHAP
+  - conformal prediction
+  - panel data leakage
+  - stress testing

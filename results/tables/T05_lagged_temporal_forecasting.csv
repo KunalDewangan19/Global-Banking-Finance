@@ -1,0 +1,9 @@
+Feature Set,Model,N Train,N Test (2020-2025),T1 R2,T1 RMSE,T1 MAE,T1 MAPE (%),T2 R2,T2 RMSE,T2 MAE,T2 MAPE (%)
+Exogenous Lagged (t-1 -> t),XGBoost,4063,932,0.7772,19.5,11.97,39.47,0.6237,13619.17,6313.88,39.22
+Exogenous Lagged (t-1 -> t),LightGBM,4063,932,0.7897,18.94,11.37,36.46,0.6437,13251.8,5982.6,36.28
+Exogenous Lagged (t-1 -> t),Extra Trees,4063,932,0.8212,17.46,10.53,35.98,0.6592,12961.8,5696.2,30.8
+Exogenous Lagged (t-1 -> t),CatBoost,4063,932,0.8133,17.85,10.82,37.47,0.6761,12636.21,5774.7,35.47
+AR(1) + Exogenous Lagged (t-1 -> t),XGBoost,4063,932,0.9447,9.71,4.8,12.67,0.9284,5941.81,2400.67,11.92
+AR(1) + Exogenous Lagged (t-1 -> t),LightGBM,4063,932,0.9448,9.7,4.58,11.9,0.9594,4475.95,1870.29,10.06
+AR(1) + Exogenous Lagged (t-1 -> t),Extra Trees,4063,932,0.9528,8.98,4.14,11.15,0.9664,4070.62,1700.24,9.07
+AR(1) + Exogenous Lagged (t-1 -> t),CatBoost,4063,932,0.9481,9.41,4.26,11.12,0.9549,4713.66,1912.94,9.58

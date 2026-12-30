@@ -1,0 +1,21 @@
+Feature,Original Column,VIF
+Lending Rate (%),Lending Interest Rate Percent,3.55
+Interest Spread (%),Interest Rate Spread Percent,2.48
+Deposit Rate (%),Deposit Interest Rate Percent,1.64
+CPI Inflation (%),Inflation Consumer Prices Percent,1.58
+Trade Openness (% GDP),Trade Percent GDP,1.36
+ATMs (/100k),ATMs Per 100k Adults,1.34
+Bank Branches (/100k),Commercial Bank Branches Per 100k Adults,1.34
+Real Interest Rate (%),Real Interest Rate Percent,1.31
+Market Cap (% GDP),Market Cap Listed Companies Percent GDP,1.28
+Total Reserves (USD),Total Reserves USD,1.1
+NPL Ratio (%),Bank Nonperforming Loans Percent,1.09
+Exchange Rate (LCU/USD),Official Exchange Rate LCU Per USD,1.07
+Current Account (% GDP),Current Account Balance Percent GDP,1.07
+FDI Inflows (% GDP),FDI Net Inflows Percent GDP,1.06
+Liquid Reserves (%),Bank Liquid Reserves Percent,1.05
+Broad Money Growth (%),Broad Money Growth Percent,1.04
+GDP Growth (%),GDP Growth Annual Percent,1.04
+Broad Money (% GDP),Broad Money Percent GDP,1.04
+Unemployment (%),Unemployment Rate Percent,1.03
+Capital-to-Assets (%),Bank Capital To Assets Percent,1.02

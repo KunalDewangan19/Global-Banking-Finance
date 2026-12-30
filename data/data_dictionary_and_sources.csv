@@ -1,0 +1,31 @@
+Column Name,Role in Study,Unit,Authoritative Source,Primary Methodological / Data Reference,Reference DOI
+Country Name,Entity Identifier (excluded from ML features),Text,World Bank WDI,World Bank Open Data (CC BY 4.0),10.1596/978-1-4648-1897-4
+Country Code,ISO-3 Entity Key (GroupKFold & panel lagging only),Text,World Bank WDI,Cerqua et al. (2026) Oxford Bull. Econ. Stat.,10.1111/obes.70019
+Region,Structural Categorical (one-hot encoded),Category,World Bank WDI,Cihak et al. (2013) NBER WP 18946,10.3386/w18946
+Income Level,Excluded from Target 2 (direct income threshold bucket),Category,World Bank WDI,World Bank Country Classifications,10.1596/978-0-8213-9503-5
+Year,Temporal Index (1995-2025; split key),Year,World Bank WDI,Cerqua et al. (2026) Oxford Bull. Econ. Stat.,10.1111/obes.70019
+Bank Nonperforming Loans Percent,Structural Predictor,Percent of total gross loans,IMF FSI / World Bank,Dursun et al. (2026) Front. Artif. Intell.,10.3389/frai.2026.1933212
+Bank Capital To Assets Percent,Structural Predictor,Percent of total assets,IMF FSI / World Bank,IMF FSI Compilation Guide (2019),10.5089/9781484396209.069
+Bank Liquid Reserves Percent,Structural Predictor,Percent of bank assets,World Bank WDI,IMF FSI Compilation Guide (2019),10.5089/9781484396209.069
+Domestic Credit Private Sector Percent GDP,Excluded from Leak-Free Track (proxy for Target 1),Percent of GDP,World Bank WDI,Arcand et al. (2015) J. Econ. Growth,10.1007/s10887-015-9115-2
+Domestic Credit By Banks Percent GDP,Target 1 (Banking Credit Depth),Percent of GDP,World Bank WDI,Schularick & Taylor (2012) AER,10.1257/aer.102.2.1029
+Domestic Credit Financial Sector Percent GDP,Excluded (aggregate superset; 78.3% missing),Percent of GDP,World Bank WDI,Beck et al. (2000) J. Financ. Econ.,10.1016/S0304-405X(00)00072-6
+Lending Interest Rate Percent,Structural Predictor,Percent per annum,IMF IFS / World Bank,Sahay et al. (2015) IMF SDN/15/08,10.5089/9781498312615.006
+Deposit Interest Rate Percent,Structural Predictor,Percent per annum,IMF IFS / World Bank,Sahay et al. (2015) IMF SDN/15/08,10.5089/9781498312615.006
+Interest Rate Spread Percent,Audited Identity (Lending - Deposit),Percentage points,IMF IFS / World Bank,Borio (2014) J. Bank. Financ.,10.1016/j.jbankfin.2013.07.031
+Real Interest Rate Percent,Structural Predictor,Percent per annum,World Bank WDI,Kaminsky & Reinhart (1999) AER,10.1257/aer.89.3.473
+Broad Money Percent GDP,Structural Predictor,Percent of GDP,World Bank WDI,King & Levine (1993) Q. J. Econ.,10.2307/2118406
+Broad Money Growth Percent,Structural Predictor,Annual percent change,World Bank WDI,Levine et al. (2000) J. Monet. Econ.,10.1016/S0304-3932(00)00017-9
+Commercial Bank Branches Per 100k Adults,Structural Predictor (Financial Access),Branches per 100k adults,IMF FAS / World Bank,Demirguc-Kunt et al. (2022) World Bank,10.1596/978-1-4648-1897-4
+ATMs Per 100k Adults,Structural Predictor (Financial Access),ATMs per 100k adults,IMF FAS / World Bank,Demirguc-Kunt et al. (2022) World Bank,10.1596/978-1-4648-1897-4
+Market Cap Listed Companies Percent GDP,Structural Predictor (Capital Market Depth),Percent of GDP,World Bank WDI,Levine (2005) Handbook Econ. Growth,10.1016/S1574-0684(05)01012-9
+GDP Current USD,Excluded from Target 2 (direct numerator),Current US Dollars,World Bank WDI,Kapoor & Narayanan (2023) Patterns,10.1016/j.patter.2023.100804
+GDP Growth Annual Percent,Structural Predictor,Annual percent change,World Bank WDI,Rousseau & Wachtel (2011) Econ. Inq.,10.1111/j.1465-7295.2009.00197.x
+GDP Per Capita Current USD,Target 2 (Macroeconomic Prosperity),Current US Dollars,World Bank WDI,Baskaya et al. (2025) J. Bank. Financ.,10.1016/j.jbankfin.2025.107504
+Inflation Consumer Prices Percent,Structural Predictor,Annual percent change,World Bank WDI,Bluwstein et al. (2023) J. Int. Econ.,10.1016/j.jinteco.2023.103773
+Unemployment Rate Percent,Structural Predictor,Percent of labor force,ILO / World Bank,Goulet Coulombe et al. (2022) J. Appl. Econ.,10.1002/jae.2910
+Official Exchange Rate LCU Per USD,Structural Predictor,LCU per USD,IMF IFS / World Bank,Laeven & Valencia (2020) IMF Econ. Rev.,10.1057/s41308-020-00107-3
+Total Reserves USD,Structural Predictor (macro buffer; sensitivity tested),Current US Dollars,IMF IFS / World Bank,Laeven & Valencia (2020) IMF Econ. Rev.,10.1057/s41308-020-00107-3
+Current Account Balance Percent GDP,Structural Predictor,Percent of GDP,IMF BoP / World Bank,Bluwstein et al. (2023) J. Int. Econ.,10.1016/j.jinteco.2023.103773
+FDI Net Inflows Percent GDP,Structural Predictor,Percent of GDP,IMF BoP / World Bank,Beck et al. (2000) J. Financ. Econ.,10.1016/S0304-405X(00)00072-6
+Trade Percent GDP,Structural Predictor,Percent of GDP,World Bank WDI,Rajan & Zingales (1998) AER (JSTOR 116849),10.2307/116849

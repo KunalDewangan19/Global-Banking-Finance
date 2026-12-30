@@ -1,0 +1,5 @@
+Model,Output,Mean Residual,Median Residual,Residual SD,Skewness,Kurtosis,Jarque-Bera,JB p-value,Breusch-Pagan LM,BP p-value,Durbin-Watson
+XGBoost,Bank Credit (% GDP),1.464,0.044,12.31,2.261,18.884,11751.4,0.0,86.93,1.1263376536665741e-20,1.984
+XGBoost,GDP Per Capita (USD),1138.76,-62.057,6310.85,3.171,19.614,13625.2,0.0,111.55,4.4822060809946784e-26,1.92
+Extra Trees,Bank Credit (% GDP),1.443,0.315,8.82,3.074,31.214,35923.9,0.0,66.43,3.6207390467107633e-16,1.901
+Extra Trees,GDP Per Capita (USD),1011.462,-17.917,4424.84,4.524,30.275,35576.6,0.0,137.87,7.76716393231891e-32,1.854

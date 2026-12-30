@@ -1,0 +1,9 @@
+Output,Income Group,N,Broad Money (% GDP),Region: Sub-Saharan Africa,ATMs (/100k),Bank Branches (/100k),Liquid Reserves (%),Region: Europe & Central Asia,Year,Lending Rate (%)
+Bank Credit (% GDP),Low Income,114,0.4426,0.4867,0.0826,0.0655,0.0561,0.0189,,
+Bank Credit (% GDP),Lower-Mid,265,0.3827,0.3097,0.0729,0.0542,0.0675,0.0269,,
+Bank Credit (% GDP),Upper-Mid,327,0.3437,0.2128,0.0642,0.059,0.0582,0.0378,,
+Bank Credit (% GDP),High Income,328,0.2773,0.231,0.0752,0.0598,0.0521,0.0841,,
+GDP Per Capita (USD),Low Income,114,0.16,0.8823,0.296,,,0.0466,0.2201,0.1037
+GDP Per Capita (USD),Lower-Mid,265,0.168,0.5286,0.2873,,,0.0919,0.2116,0.1025
+GDP Per Capita (USD),Upper-Mid,327,0.1419,0.3664,0.2516,,,0.1117,0.1757,0.1201
+GDP Per Capita (USD),High Income,328,0.1506,0.4647,0.3306,,,0.2105,0.1284,0.1077

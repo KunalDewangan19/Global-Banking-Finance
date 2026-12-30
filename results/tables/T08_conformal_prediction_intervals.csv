@@ -1,0 +1,17 @@
+Model,Output,Nominal Coverage (%),Empirical PICP (%),MPIW,Winkler Score,q_hat (log1p)
+XGBoost,Bank Credit (% GDP),90,89.17,36.65,47.26,0.4117
+XGBoost,Bank Credit (% GDP),95,95.07,49.62,57.57,0.5457
+XGBoost,GDP Per Capita (USD),90,91.59,15934.91,22084.2,0.7068
+XGBoost,GDP Per Capita (USD),95,95.36,20653.07,27942.69,0.8773
+LightGBM,Bank Credit (% GDP),90,89.94,34.22,43.61,0.3798
+LightGBM,Bank Credit (% GDP),95,95.07,45.61,53.24,0.4977
+LightGBM,GDP Per Capita (USD),90,91.49,13705.85,19077.05,0.5929
+LightGBM,GDP Per Capita (USD),95,95.65,18371.87,24536.4,0.7652
+Extra Trees,Bank Credit (% GDP),90,90.81,30.76,39.41,0.3498
+Extra Trees,Bank Credit (% GDP),95,95.36,42.39,49.25,0.474
+Extra Trees,GDP Per Capita (USD),90,91.39,10579.63,16265.49,0.4846
+Extra Trees,GDP Per Capita (USD),95,94.58,14416.46,22117.49,0.6416
+CatBoost,Bank Credit (% GDP),90,91.49,35.29,42.2,0.3949
+CatBoost,Bank Credit (% GDP),95,96.13,48.13,51.83,0.5277
+CatBoost,GDP Per Capita (USD),90,90.81,12932.23,18472.03,0.5734
+CatBoost,GDP Per Capita (USD),95,95.84,18597.2,23799.09,0.7868

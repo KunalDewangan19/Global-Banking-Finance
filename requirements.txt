@@ -1,0 +1,19 @@
+# Core scientific computing
+numpy>=2.0,<2.4
+pandas>=2.2,<3.0
+scipy>=1.13
+statsmodels>=0.14
+
+# Machine learning & explainability
+scikit-learn>=1.5
+xgboost>=2.1
+lightgbm>=4.5
+catboost>=1.2
+shap>=0.46
+
+# Visualization & animation
+matplotlib>=3.9
+seaborn>=0.13
+pillow>=10.4
+imageio>=2.35
+openpyxl>=3.1

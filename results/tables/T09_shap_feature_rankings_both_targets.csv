@@ -1,0 +1,163 @@
+Output,Model,Rank,Feature,Mean |SHAP|
+Bank Credit (% GDP),XGBoost,1,Broad Money (% GDP),0.39951
+Bank Credit (% GDP),XGBoost,2,Region: Sub-Saharan Africa,0.10174
+Bank Credit (% GDP),XGBoost,3,ATMs (/100k),0.08908
+Bank Credit (% GDP),XGBoost,4,Liquid Reserves (%),0.07451
+Bank Credit (% GDP),XGBoost,5,Bank Branches (/100k),0.05595
+Bank Credit (% GDP),XGBoost,6,Market Cap (% GDP),0.0554
+Bank Credit (% GDP),XGBoost,7,Exchange Rate (LCU/USD),0.04754
+Bank Credit (% GDP),XGBoost,8,Total Reserves (USD),0.04744
+Bank Credit (% GDP),XGBoost,9,Lending Rate (%),0.04587
+Bank Credit (% GDP),XGBoost,10,Trade Openness (% GDP),0.03055
+Bank Credit (% GDP),XGBoost,11,Region: MENA & Pak.,0.02902
+Bank Credit (% GDP),XGBoost,12,Unemployment (%),0.02668
+Bank Credit (% GDP),XGBoost,13,CPI Inflation (%),0.02635
+Bank Credit (% GDP),XGBoost,14,Region: Europe & Central Asia,0.02624
+Bank Credit (% GDP),XGBoost,15,Current Account (% GDP),0.02301
+Bank Credit (% GDP),XGBoost,16,Broad Money Growth (%),0.01871
+Bank Credit (% GDP),XGBoost,17,Region: Latin America & Caribbean,0.01667
+Bank Credit (% GDP),XGBoost,18,Deposit Rate (%),0.01631
+Bank Credit (% GDP),XGBoost,19,FDI Inflows (% GDP),0.01181
+Bank Credit (% GDP),XGBoost,20,Year,0.01155
+Bank Credit (% GDP),XGBoost,21,Capital-to-Assets (%),0.01116
+Bank Credit (% GDP),XGBoost,22,Real Interest Rate (%),0.01032
+Bank Credit (% GDP),XGBoost,23,NPL Ratio (%),0.00956
+Bank Credit (% GDP),XGBoost,24,GDP Growth (%),0.0086
+Bank Credit (% GDP),XGBoost,25,Region: East Asia & Pacific,0.00443
+Bank Credit (% GDP),XGBoost,26,Region: South Asia,0.00189
+Bank Credit (% GDP),XGBoost,27,Region: North America,0.0011
+Bank Credit (% GDP),LightGBM,1,Broad Money (% GDP),0.45091
+Bank Credit (% GDP),LightGBM,2,Region: Sub-Saharan Africa,0.0852
+Bank Credit (% GDP),LightGBM,3,Liquid Reserves (%),0.07885
+Bank Credit (% GDP),LightGBM,4,ATMs (/100k),0.07212
+Bank Credit (% GDP),LightGBM,5,Exchange Rate (LCU/USD),0.0546
+Bank Credit (% GDP),LightGBM,6,Market Cap (% GDP),0.04843
+Bank Credit (% GDP),LightGBM,7,Total Reserves (USD),0.04814
+Bank Credit (% GDP),LightGBM,8,Bank Branches (/100k),0.04747
+Bank Credit (% GDP),LightGBM,9,Lending Rate (%),0.04208
+Bank Credit (% GDP),LightGBM,10,Trade Openness (% GDP),0.03637
+Bank Credit (% GDP),LightGBM,11,Unemployment (%),0.03342
+Bank Credit (% GDP),LightGBM,12,Current Account (% GDP),0.02821
+Bank Credit (% GDP),LightGBM,13,Region: MENA & Pak.,0.02821
+Bank Credit (% GDP),LightGBM,14,Region: Europe & Central Asia,0.02777
+Bank Credit (% GDP),LightGBM,15,CPI Inflation (%),0.02305
+Bank Credit (% GDP),LightGBM,16,Deposit Rate (%),0.02267
+Bank Credit (% GDP),LightGBM,17,Region: Latin America & Caribbean,0.01995
+Bank Credit (% GDP),LightGBM,18,Year,0.01873
+Bank Credit (% GDP),LightGBM,19,Broad Money Growth (%),0.01859
+Bank Credit (% GDP),LightGBM,20,FDI Inflows (% GDP),0.01419
+Bank Credit (% GDP),LightGBM,21,Capital-to-Assets (%),0.01218
+Bank Credit (% GDP),LightGBM,22,Real Interest Rate (%),0.01186
+Bank Credit (% GDP),LightGBM,23,GDP Growth (%),0.01031
+Bank Credit (% GDP),LightGBM,24,NPL Ratio (%),0.01
+Bank Credit (% GDP),LightGBM,25,Region: East Asia & Pacific,0.00622
+Bank Credit (% GDP),LightGBM,26,Region: South Asia,0.00195
+Bank Credit (% GDP),LightGBM,27,Region: North America,0.00042
+Bank Credit (% GDP),Extra Trees,1,Broad Money (% GDP),0.34353
+Bank Credit (% GDP),Extra Trees,2,Region: Sub-Saharan Africa,0.27358
+Bank Credit (% GDP),Extra Trees,3,ATMs (/100k),0.07191
+Bank Credit (% GDP),Extra Trees,4,Bank Branches (/100k),0.05874
+Bank Credit (% GDP),Extra Trees,5,Liquid Reserves (%),0.05843
+Bank Credit (% GDP),Extra Trees,6,Region: Europe & Central Asia,0.04758
+Bank Credit (% GDP),Extra Trees,7,Market Cap (% GDP),0.03887
+Bank Credit (% GDP),Extra Trees,8,Region: MENA & Pak.,0.02722
+Bank Credit (% GDP),Extra Trees,9,Lending Rate (%),0.02623
+Bank Credit (% GDP),Extra Trees,10,Year,0.02602
+Bank Credit (% GDP),Extra Trees,11,Deposit Rate (%),0.01809
+Bank Credit (% GDP),Extra Trees,12,Total Reserves (USD),0.01639
+Bank Credit (% GDP),Extra Trees,13,CPI Inflation (%),0.01633
+Bank Credit (% GDP),Extra Trees,14,Trade Openness (% GDP),0.01624
+Bank Credit (% GDP),Extra Trees,15,Region: East Asia & Pacific,0.01591
+Bank Credit (% GDP),Extra Trees,16,Unemployment (%),0.01582
+Bank Credit (% GDP),Extra Trees,17,Capital-to-Assets (%),0.0126
+Bank Credit (% GDP),Extra Trees,18,Region: Latin America & Caribbean,0.01245
+Bank Credit (% GDP),Extra Trees,19,Exchange Rate (LCU/USD),0.01164
+Bank Credit (% GDP),Extra Trees,20,Broad Money Growth (%),0.01136
+Bank Credit (% GDP),Extra Trees,21,Current Account (% GDP),0.00748
+Bank Credit (% GDP),Extra Trees,22,NPL Ratio (%),0.00557
+Bank Credit (% GDP),Extra Trees,23,Real Interest Rate (%),0.00519
+Bank Credit (% GDP),Extra Trees,24,FDI Inflows (% GDP),0.00458
+Bank Credit (% GDP),Extra Trees,25,Region: South Asia,0.0035
+Bank Credit (% GDP),Extra Trees,26,GDP Growth (%),0.00331
+Bank Credit (% GDP),Extra Trees,27,Region: North America,0.00055
+GDP Per Capita (USD),XGBoost,1,ATMs (/100k),0.42256
+GDP Per Capita (USD),XGBoost,2,Total Reserves (USD),0.25389
+GDP Per Capita (USD),XGBoost,3,Broad Money (% GDP),0.22155
+GDP Per Capita (USD),XGBoost,4,Exchange Rate (LCU/USD),0.18985
+GDP Per Capita (USD),XGBoost,5,Lending Rate (%),0.14224
+GDP Per Capita (USD),XGBoost,6,Region: Sub-Saharan Africa,0.11505
+GDP Per Capita (USD),XGBoost,7,Year,0.10935
+GDP Per Capita (USD),XGBoost,8,Unemployment (%),0.09356
+GDP Per Capita (USD),XGBoost,9,Region: Europe & Central Asia,0.08336
+GDP Per Capita (USD),XGBoost,10,Current Account (% GDP),0.07843
+GDP Per Capita (USD),XGBoost,11,Bank Branches (/100k),0.07814
+GDP Per Capita (USD),XGBoost,12,Region: Latin America & Caribbean,0.07375
+GDP Per Capita (USD),XGBoost,13,Liquid Reserves (%),0.05527
+GDP Per Capita (USD),XGBoost,14,Deposit Rate (%),0.0547
+GDP Per Capita (USD),XGBoost,15,Trade Openness (% GDP),0.0507
+GDP Per Capita (USD),XGBoost,16,Market Cap (% GDP),0.04833
+GDP Per Capita (USD),XGBoost,17,Broad Money Growth (%),0.04623
+GDP Per Capita (USD),XGBoost,18,CPI Inflation (%),0.03128
+GDP Per Capita (USD),XGBoost,19,FDI Inflows (% GDP),0.02645
+GDP Per Capita (USD),XGBoost,20,NPL Ratio (%),0.02586
+GDP Per Capita (USD),XGBoost,21,GDP Growth (%),0.02159
+GDP Per Capita (USD),XGBoost,22,Region: East Asia & Pacific,0.02156
+GDP Per Capita (USD),XGBoost,23,Capital-to-Assets (%),0.01947
+GDP Per Capita (USD),XGBoost,24,Region: South Asia,0.01415
+GDP Per Capita (USD),XGBoost,25,Real Interest Rate (%),0.00856
+GDP Per Capita (USD),XGBoost,26,Region: MENA & Pak.,0.00733
+GDP Per Capita (USD),XGBoost,27,Region: North America,0.0004
+GDP Per Capita (USD),LightGBM,1,ATMs (/100k),0.44808
+GDP Per Capita (USD),LightGBM,2,Total Reserves (USD),0.25513
+GDP Per Capita (USD),LightGBM,3,Broad Money (% GDP),0.21591
+GDP Per Capita (USD),LightGBM,4,Exchange Rate (LCU/USD),0.18324
+GDP Per Capita (USD),LightGBM,5,Lending Rate (%),0.1505
+GDP Per Capita (USD),LightGBM,6,Year,0.12691
+GDP Per Capita (USD),LightGBM,7,Region: Sub-Saharan Africa,0.12386
+GDP Per Capita (USD),LightGBM,8,Region: Europe & Central Asia,0.09935
+GDP Per Capita (USD),LightGBM,9,Unemployment (%),0.09871
+GDP Per Capita (USD),LightGBM,10,Current Account (% GDP),0.08446
+GDP Per Capita (USD),LightGBM,11,Region: Latin America & Caribbean,0.08071
+GDP Per Capita (USD),LightGBM,12,Bank Branches (/100k),0.07426
+GDP Per Capita (USD),LightGBM,13,Liquid Reserves (%),0.06665
+GDP Per Capita (USD),LightGBM,14,Deposit Rate (%),0.06267
+GDP Per Capita (USD),LightGBM,15,Trade Openness (% GDP),0.05295
+GDP Per Capita (USD),LightGBM,16,Market Cap (% GDP),0.04264
+GDP Per Capita (USD),LightGBM,17,Broad Money Growth (%),0.04105
+GDP Per Capita (USD),LightGBM,18,NPL Ratio (%),0.03024
+GDP Per Capita (USD),LightGBM,19,FDI Inflows (% GDP),0.03002
+GDP Per Capita (USD),LightGBM,20,CPI Inflation (%),0.02934
+GDP Per Capita (USD),LightGBM,21,Region: East Asia & Pacific,0.02476
+GDP Per Capita (USD),LightGBM,22,GDP Growth (%),0.02269
+GDP Per Capita (USD),LightGBM,23,Capital-to-Assets (%),0.01892
+GDP Per Capita (USD),LightGBM,24,Real Interest Rate (%),0.01162
+GDP Per Capita (USD),LightGBM,25,Region: South Asia,0.01065
+GDP Per Capita (USD),LightGBM,26,Region: MENA & Pak.,0.00528
+GDP Per Capita (USD),LightGBM,27,Region: North America,0.00031
+GDP Per Capita (USD),Extra Trees,1,Region: Sub-Saharan Africa,0.49603
+GDP Per Capita (USD),Extra Trees,2,ATMs (/100k),0.2907
+GDP Per Capita (USD),Extra Trees,3,Year,0.17482
+GDP Per Capita (USD),Extra Trees,4,Broad Money (% GDP),0.15334
+GDP Per Capita (USD),Extra Trees,5,Region: Europe & Central Asia,0.13078
+GDP Per Capita (USD),Extra Trees,6,Lending Rate (%),0.10987
+GDP Per Capita (USD),Extra Trees,7,Total Reserves (USD),0.09458
+GDP Per Capita (USD),Extra Trees,8,Unemployment (%),0.08069
+GDP Per Capita (USD),Extra Trees,9,Bank Branches (/100k),0.06513
+GDP Per Capita (USD),Extra Trees,10,Trade Openness (% GDP),0.06322
+GDP Per Capita (USD),Extra Trees,11,Region: East Asia & Pacific,0.06299
+GDP Per Capita (USD),Extra Trees,12,Market Cap (% GDP),0.06029
+GDP Per Capita (USD),Extra Trees,13,Deposit Rate (%),0.0565
+GDP Per Capita (USD),Extra Trees,14,Current Account (% GDP),0.0519
+GDP Per Capita (USD),Extra Trees,15,Region: South Asia,0.04762
+GDP Per Capita (USD),Extra Trees,16,Region: Latin America & Caribbean,0.03534
+GDP Per Capita (USD),Extra Trees,17,Exchange Rate (LCU/USD),0.03393
+GDP Per Capita (USD),Extra Trees,18,Liquid Reserves (%),0.03176
+GDP Per Capita (USD),Extra Trees,19,Capital-to-Assets (%),0.0281
+GDP Per Capita (USD),Extra Trees,20,CPI Inflation (%),0.02374
+GDP Per Capita (USD),Extra Trees,21,Broad Money Growth (%),0.02277
+GDP Per Capita (USD),Extra Trees,22,NPL Ratio (%),0.02193
+GDP Per Capita (USD),Extra Trees,23,Region: MENA & Pak.,0.02172
+GDP Per Capita (USD),Extra Trees,24,Region: North America,0.01048
+GDP Per Capita (USD),Extra Trees,25,Real Interest Rate (%),0.01036
+GDP Per Capita (USD),Extra Trees,26,FDI Inflows (% GDP),0.00781
+GDP Per Capita (USD),Extra Trees,27,GDP Growth (%),0.00717

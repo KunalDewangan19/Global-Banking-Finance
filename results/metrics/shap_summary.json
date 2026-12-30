@@ -1,0 +1,115 @@
+{
+  "n_eval": 1034,
+  "top5_t1_xgb": [
+    {
+      "Output": "Bank Credit (% GDP)",
+      "Model": "XGBoost",
+      "Rank": 1,
+      "Feature": "Broad Money (% GDP)",
+      "Mean |SHAP|": 0.39951
+    },
+    {
+      "Output": "Bank Credit (% GDP)",
+      "Model": "XGBoost",
+      "Rank": 2,
+      "Feature": "Region: Sub-Saharan Africa",
+      "Mean |SHAP|": 0.10174
+    },
+    {
+      "Output": "Bank Credit (% GDP)",
+      "Model": "XGBoost",
+      "Rank": 3,
+      "Feature": "ATMs (/100k)",
+      "Mean |SHAP|": 0.08908
+    },
+    {
+      "Output": "Bank Credit (% GDP)",
+      "Model": "XGBoost",
+      "Rank": 4,
+      "Feature": "Liquid Reserves (%)",
+      "Mean |SHAP|": 0.07451
+    },
+    {
+      "Output": "Bank Credit (% GDP)",
+      "Model": "XGBoost",
+      "Rank": 5,
+      "Feature": "Bank Branches (/100k)",
+      "Mean |SHAP|": 0.05595
+    }
+  ],
+  "top5_t2_xgb": [
+    {
+      "Output": "GDP Per Capita (USD)",
+      "Model": "XGBoost",
+      "Rank": 1,
+      "Feature": "ATMs (/100k)",
+      "Mean |SHAP|": 0.42256
+    },
+    {
+      "Output": "GDP Per Capita (USD)",
+      "Model": "XGBoost",
+      "Rank": 2,
+      "Feature": "Total Reserves (USD)",
+      "Mean |SHAP|": 0.25389
+    },
+    {
+      "Output": "GDP Per Capita (USD)",
+      "Model": "XGBoost",
+      "Rank": 3,
+      "Feature": "Broad Money (% GDP)",
+      "Mean |SHAP|": 0.22155
+    },
+    {
+      "Output": "GDP Per Capita (USD)",
+      "Model": "XGBoost",
+      "Rank": 4,
+      "Feature": "Exchange Rate (LCU/USD)",
+      "Mean |SHAP|": 0.18985
+    },
+    {
+      "Output": "GDP Per Capita (USD)",
+      "Model": "XGBoost",
+      "Rank": 5,
+      "Feature": "Lending Rate (%)",
+      "Mean |SHAP|": 0.14224
+    }
+  ],
+  "cross_model_spearman": [
+    {
+      "Output": "Bank Credit (% GDP)",
+      "Model Pair": "XGBoost vs. LightGBM",
+      "Spearman rho": 0.9835,
+      "p-value": 4.328879596026211e-20
+    },
+    {
+      "Output": "Bank Credit (% GDP)",
+      "Model Pair": "XGBoost vs. Extra Trees",
+      "Spearman rho": 0.8114,
+      "p-value": 2.8314696002965116e-07
+    },
+    {
+      "Output": "Bank Credit (% GDP)",
+      "Model Pair": "LightGBM vs. Extra Trees",
+      "Spearman rho": 0.7875,
+      "p-value": 1.0889390955443272e-06
+    },
+    {
+      "Output": "GDP Per Capita (USD)",
+      "Model Pair": "XGBoost vs. LightGBM",
+      "Spearman rho": 0.9945,
+      "p-value": 4.987594490522964e-26
+    },
+    {
+      "Output": "GDP Per Capita (USD)",
+      "Model Pair": "XGBoost vs. Extra Trees",
+      "Spearman rho": 0.7857,
+      "p-value": 1.1993286051789336e-06
+    },
+    {
+      "Output": "GDP Per Capita (USD)",
+      "Model Pair": "LightGBM vs. Extra Trees",
+      "Spearman rho": 0.7833,
+      "p-value": 1.3621628036583059e-06
+    }
+  ]
+}

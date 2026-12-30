@@ -1,0 +1,23 @@
+Test,Output,Comparison,Statistic,p-value,Significant (α=0.05),Best Model / Rank 1
+Friedman Omnibus (10-Fold R²),Bank Credit (% GDP),All 7 Models,54.2571,6.546739061656967e-10,True,Extra Trees (rank=1.10)
+Wilcoxon Signed-Rank (Holm),Bank Credit (% GDP),Extra Trees vs. Ridge,0.0,0.011719,True,Extra Trees
+Wilcoxon Signed-Rank (Holm),Bank Credit (% GDP),Extra Trees vs. Random Forest,0.0,0.009766,True,Extra Trees
+Wilcoxon Signed-Rank (Holm),Bank Credit (% GDP),Extra Trees vs. XGBoost,0.0,0.007812,True,Extra Trees
+Wilcoxon Signed-Rank (Holm),Bank Credit (% GDP),Extra Trees vs. LightGBM,1.0,0.003906,True,Extra Trees
+Wilcoxon Signed-Rank (Holm),Bank Credit (% GDP),Extra Trees vs. CatBoost,0.0,0.005859,True,Extra Trees
+Wilcoxon Signed-Rank (Holm),Bank Credit (% GDP),Extra Trees vs. MLP,0.0,0.003906,True,Extra Trees
+Diebold-Mariano (2020-2025),Bank Credit (% GDP),Extra Trees vs. Ridge,-1.771,0.076931,False,Extra Trees
+Diebold-Mariano (2020-2025),Bank Credit (% GDP),Extra Trees vs. XGBoost,-4.925,1e-06,True,Extra Trees
+Diebold-Mariano (2020-2025),Bank Credit (% GDP),Extra Trees vs. LightGBM,-3.503,0.000481,True,Extra Trees
+Diebold-Mariano (2020-2025),Bank Credit (% GDP),Extra Trees vs. CatBoost,-4.69,3e-06,True,Extra Trees
+Friedman Omnibus (10-Fold R²),GDP Per Capita (USD),All 7 Models,54.6,5.582714852233355e-10,True,Extra Trees (rank=1.00)
+Wilcoxon Signed-Rank (Holm),GDP Per Capita (USD),Extra Trees vs. Ridge,0.0,0.011719,True,Extra Trees
+Wilcoxon Signed-Rank (Holm),GDP Per Capita (USD),Extra Trees vs. Random Forest,0.0,0.009766,True,Extra Trees
+Wilcoxon Signed-Rank (Holm),GDP Per Capita (USD),Extra Trees vs. XGBoost,0.0,0.007812,True,Extra Trees
+Wilcoxon Signed-Rank (Holm),GDP Per Capita (USD),Extra Trees vs. LightGBM,0.0,0.005859,True,Extra Trees
+Wilcoxon Signed-Rank (Holm),GDP Per Capita (USD),Extra Trees vs. CatBoost,0.0,0.003906,True,Extra Trees
+Wilcoxon Signed-Rank (Holm),GDP Per Capita (USD),Extra Trees vs. MLP,0.0,0.001953,True,Extra Trees
+Diebold-Mariano (2020-2025),GDP Per Capita (USD),Extra Trees vs. Ridge,-1.685,0.092368,False,Extra Trees
+Diebold-Mariano (2020-2025),GDP Per Capita (USD),Extra Trees vs. XGBoost,-2.572,0.010267,True,Extra Trees
+Diebold-Mariano (2020-2025),GDP Per Capita (USD),Extra Trees vs. LightGBM,-0.644,0.519698,False,Extra Trees
+Diebold-Mariano (2020-2025),GDP Per Capita (USD),Extra Trees vs. CatBoost,-1.358,0.174885,False,Extra Trees

@@ -1,0 +1,9 @@
+Output,Income Group,N,90% Conformal PICP (%),Mean Width
+Bank Credit (% GDP),Low Income,114,81.58,8.94
+Bank Credit (% GDP),Lower-Mid,265,89.06,17.49
+Bank Credit (% GDP),Upper-Mid,327,92.66,29.07
+Bank Credit (% GDP),High Income,328,93.6,50.74
+GDP Per Capita (USD),Low Income,114,89.47,688.63
+GDP Per Capita (USD),Lower-Mid,265,90.94,1946.2
+GDP Per Capita (USD),Upper-Mid,327,92.97,5030.57
+GDP Per Capita (USD),High Income,328,90.85,26524.68

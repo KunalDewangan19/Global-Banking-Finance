@@ -1,0 +1,61 @@
+Model,Output,Rank,Feature,Mean R2 Drop,SD R2 Drop
+XGBoost,Bank Credit (% GDP),1,Broad Money (% GDP),0.56022,0.01694
+XGBoost,Bank Credit (% GDP),2,Liquid Reserves (%),0.05179,0.00231
+XGBoost,Bank Credit (% GDP),3,ATMs (/100k),0.03746,0.00273
+XGBoost,Bank Credit (% GDP),4,Region: Sub-Saharan Africa,0.0298,0.00284
+XGBoost,Bank Credit (% GDP),5,Exchange Rate (LCU/USD),0.02953,0.00136
+XGBoost,Bank Credit (% GDP),6,Total Reserves (USD),0.02567,0.00196
+XGBoost,Bank Credit (% GDP),7,Bank Branches (/100k),0.02371,0.0024
+XGBoost,Bank Credit (% GDP),8,Unemployment (%),0.0205,0.00146
+XGBoost,Bank Credit (% GDP),9,Market Cap (% GDP),0.01958,0.00183
+XGBoost,Bank Credit (% GDP),10,Region: MENA & Pak.,0.01742,0.002
+XGBoost,Bank Credit (% GDP),11,Lending Rate (%),0.01457,0.0012
+XGBoost,Bank Credit (% GDP),12,Trade Openness (% GDP),0.01293,0.00118
+XGBoost,Bank Credit (% GDP),13,Current Account (% GDP),0.01177,0.00046
+XGBoost,Bank Credit (% GDP),14,Capital-to-Assets (%),0.00872,0.00206
+XGBoost,Bank Credit (% GDP),15,Region: Europe & Central Asia,0.0085,0.00099
+XGBoost,GDP Per Capita (USD),1,ATMs (/100k),0.17723,0.00864
+XGBoost,GDP Per Capita (USD),2,Total Reserves (USD),0.11164,0.00628
+XGBoost,GDP Per Capita (USD),3,Broad Money (% GDP),0.06364,0.00503
+XGBoost,GDP Per Capita (USD),4,Exchange Rate (LCU/USD),0.06324,0.00577
+XGBoost,GDP Per Capita (USD),5,Lending Rate (%),0.04806,0.00342
+XGBoost,GDP Per Capita (USD),6,Unemployment (%),0.04365,0.00243
+XGBoost,GDP Per Capita (USD),7,Year,0.03166,0.00222
+XGBoost,GDP Per Capita (USD),8,Region: Europe & Central Asia,0.0284,0.00261
+XGBoost,GDP Per Capita (USD),9,Region: Sub-Saharan Africa,0.02433,0.0018
+XGBoost,GDP Per Capita (USD),10,Region: Latin America & Caribbean,0.02297,0.00134
+XGBoost,GDP Per Capita (USD),11,Bank Branches (/100k),0.01786,0.00117
+XGBoost,GDP Per Capita (USD),12,Trade Openness (% GDP),0.01773,0.00112
+XGBoost,GDP Per Capita (USD),13,Liquid Reserves (%),0.01756,0.00144
+XGBoost,GDP Per Capita (USD),14,Current Account (% GDP),0.01691,0.00132
+XGBoost,GDP Per Capita (USD),15,Deposit Rate (%),0.01578,0.00076
+Extra Trees,Bank Credit (% GDP),1,Broad Money (% GDP),0.61688,0.02005
+Extra Trees,Bank Credit (% GDP),2,Region: Sub-Saharan Africa,0.14286,0.00998
+Extra Trees,Bank Credit (% GDP),3,Liquid Reserves (%),0.04858,0.00297
+Extra Trees,Bank Credit (% GDP),4,ATMs (/100k),0.04463,0.00314
+Extra Trees,Bank Credit (% GDP),5,Region: Europe & Central Asia,0.03927,0.00233
+Extra Trees,Bank Credit (% GDP),6,Bank Branches (/100k),0.03658,0.00323
+Extra Trees,Bank Credit (% GDP),7,Market Cap (% GDP),0.02355,0.00279
+Extra Trees,Bank Credit (% GDP),8,Region: MENA & Pak.,0.0226,0.00208
+Extra Trees,Bank Credit (% GDP),9,Unemployment (%),0.02217,0.00153
+Extra Trees,Bank Credit (% GDP),10,Year,0.02134,0.00125
+Extra Trees,Bank Credit (% GDP),11,Total Reserves (USD),0.01352,0.00114
+Extra Trees,Bank Credit (% GDP),12,Trade Openness (% GDP),0.01286,0.00159
+Extra Trees,Bank Credit (% GDP),13,Lending Rate (%),0.0119,0.00053
+Extra Trees,Bank Credit (% GDP),14,Region: Latin America & Caribbean,0.01176,0.00248
+Extra Trees,Bank Credit (% GDP),15,Exchange Rate (LCU/USD),0.01162,0.00064
+Extra Trees,GDP Per Capita (USD),1,Region: Sub-Saharan Africa,0.25852,0.01691
+Extra Trees,GDP Per Capita (USD),2,ATMs (/100k),0.15493,0.01014
+Extra Trees,GDP Per Capita (USD),3,Broad Money (% GDP),0.08361,0.00563
+Extra Trees,GDP Per Capita (USD),4,Region: Europe & Central Asia,0.07746,0.0047
+Extra Trees,GDP Per Capita (USD),5,Year,0.07462,0.00271
+Extra Trees,GDP Per Capita (USD),6,Unemployment (%),0.06156,0.00364
+Extra Trees,GDP Per Capita (USD),7,Lending Rate (%),0.04572,0.00264
+Extra Trees,GDP Per Capita (USD),8,Total Reserves (USD),0.04142,0.00263
+Extra Trees,GDP Per Capita (USD),9,Trade Openness (% GDP),0.04052,0.0042
+Extra Trees,GDP Per Capita (USD),10,Region: East Asia & Pacific,0.02693,0.00166
+Extra Trees,GDP Per Capita (USD),11,Bank Branches (/100k),0.02408,0.00209
+Extra Trees,GDP Per Capita (USD),12,Deposit Rate (%),0.02083,0.0013
+Extra Trees,GDP Per Capita (USD),13,Region: South Asia,0.02032,0.00225
+Extra Trees,GDP Per Capita (USD),14,Exchange Rate (LCU/USD),0.01889,0.00126
+Extra Trees,GDP Per Capita (USD),15,Region: Latin America & Caribbean,0.0154,0.00035
